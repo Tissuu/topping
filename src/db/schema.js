@@ -35,3 +35,5 @@ export const orderItemToppings = pgTable('order_item_toppings', {
     orderItemId: integer('order_item_id').notNull().references(() => orderItems.id, { onDelete: 'cascade' }),
     toppingId: integer('topping_id').notNull().references(() => toppings.id, { onDelete: 'restrict' })
 }, (t) => [primaryKey({columns: [t.orderItemId, t.toppingId]})])
+
+// 123123123
